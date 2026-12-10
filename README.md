@@ -72,16 +72,38 @@ National Cheng Kung University (NCKU, 國立成功大學) is a public research u
 
 Everything profiled for National Cheng Kung University is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/ncku/](https://apis.io/providers/ncku/)** — or go straight to one of the APIs or properties below.
 
-### APIs (4)
+### APIs (20)
 
 - [NCKU Open Data Platform (CKAN Action API)](https://apis.io/apis/ncku/opendata/) — NCKU's institutional open data portal, a CKAN 2.0 deployment on NCKU's own host publishing 108 datasets from the university and its affiliated units —…
 - [NCKU Library discovery (Ex Libris Primo VE tenancy)](https://apis.io/apis/ncku/library-discovery/) — NCKU Library's catalog and discovery layer runs on Ex Libris Primo VE backed by Alma, under the NCKU tenant view 886NCKU_INST. The search interface is a…
 - [NCKU Institutional Repository (NCKUR, DSpace)](https://apis.io/apis/ncku/institutional-repository/) — NCKUR is NCKU's institutional repository — theses, dissertations and university scholarly output under handle prefix 987654321, with roughly 294 handle…
 - [ROR organization record (01b8kcc49)](https://apis.io/apis/ncku/ror-registration/) — NCKU's Research Organization Registry record — ror.org/01b8kcc49, established 1931, status active, declared domain ncku.edu.tw — and the canonical…
+- [National Cheng Kung University Activities API](https://apis.io/apis/ncku/ncku-activities-api/) — Activities
+- [National Cheng Kung University Client Prefixes API](https://apis.io/apis/ncku/ncku-client-prefixes-api/) — Client Prefixes
+- [National Cheng Kung University Clients API](https://apis.io/apis/ncku/ncku-clients-api/) — Clients
+- [National Cheng Kung University Credentials API](https://apis.io/apis/ncku/ncku-credentials-api/) — The credentials API from National Cheng Kung University, for credentials.
+- [National Cheng Kung University Doi API](https://apis.io/apis/ncku/ncku-doi-api/) — The Doi API from National Cheng Kung University, for doi.
+- [National Cheng Kung University Dois API](https://apis.io/apis/ncku/ncku-dois-api/) — DOIs
+- [National Cheng Kung University Events API](https://apis.io/apis/ncku/ncku-events-api/) — Events
+- [National Cheng Kung University Heartbeat API](https://apis.io/apis/ncku/ncku-heartbeat-api/) — Heartbeat
+- [National Cheng Kung University Media API](https://apis.io/apis/ncku/ncku-media-api/) — The Media API from National Cheng Kung University, for media.
+- [National Cheng Kung University Metadata API](https://apis.io/apis/ncku/ncku-metadata-api/) — The Metadata API from National Cheng Kung University, for metadata.
+- [National Cheng Kung University Prefixes API](https://apis.io/apis/ncku/ncku-prefixes-api/) — Prefixes
+- [National Cheng Kung University Provider Prefixes API](https://apis.io/apis/ncku/ncku-provider-prefixes-api/) — Provider Prefixes
+- [National Cheng Kung University Providers API](https://apis.io/apis/ncku/ncku-providers-api/) — Providers
+- [National Cheng Kung University Reports API](https://apis.io/apis/ncku/ncku-reports-api/) — Reports
+- [National Cheng Kung University Repositories API](https://apis.io/apis/ncku/ncku-repositories-api/) — The repositories API from National Cheng Kung University, for repositories.
+- [National Cheng Kung University Usage Tracker API](https://apis.io/apis/ncku/ncku-usage-tracker-api/) — Usage Tracker Metric API
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [National Cheng Kung University Agentic Access](https://apis.io/agentic-access/ncku/ncku-agentic-access/)
 
 #### JSON-LD (1)
 
@@ -89,50 +111,58 @@ Linked-data contexts for the provider's vocabulary.
 
 - [Ncku Context](https://apis.io/jsonld/ncku/ncku-context/)
 
-#### Security (1)
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [National Cheng Kung University API Rules](https://apis.io/rules/ncku/ncku-rules/)
+
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Ncku Domain Security](https://apis.io/security/ncku/ncku-domain-security/)
+- [National Cheng Kung University Authentication](https://apis.io/security/ncku/ncku-authentication/)
+- [National Cheng Kung University Domain Security](https://apis.io/security/ncku/ncku-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Ncku Plans Pricing](https://apis.io/plans/ncku/ncku-plans-pricing/)
+- [National Cheng Kung University Plans Pricing](https://apis.io/plans/ncku/ncku-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Ncku Rate Limits](https://apis.io/rate-limits/ncku/ncku-rate-limits/)
+- [National Cheng Kung University Rate Limits](https://apis.io/rate-limits/ncku/ncku-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Ncku Finops](https://apis.io/finops/ncku/ncku-finops/)
+- [National Cheng Kung University Finops](https://apis.io/finops/ncku/ncku-finops/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.ncku.edu.tw/index.php?Lang=en)
+- [Documentation](https://developers.exlibrisgroup.com/)
 - [Terms of service](https://data.ncku.edu.tw/zh_TW/about)
 - [GitHub](https://github.com/ncku-csie)
 
 ## API Evangelist rating
 
-**Kin Score 14.0** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 15.3** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 62.5 |
-| Contract quality | 14.3 |
+| Contract quality | 16.8 |
 | Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 9.5 |
-| Access clarity | 10.5 |
+| Access clarity | 17.0 |
 
 **Agent readiness 0.6** — human-only
 
@@ -157,8 +187,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 12.7** — Education & Research
+**Regulatory alignment 6.9** — Education & Research
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/ncku/](https://apis.io/providers/ncku/).
 
