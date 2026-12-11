@@ -105,6 +105,32 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [National Cheng Kung University Agentic Access](https://apis.io/agentic-access/ncku/ncku-agentic-access/)
 
+#### JSON Schema (21)
+
+The data models the API reads and writes.
+
+- [Activity](https://apis.io/schemas/ncku/ncku-activity/)
+- [ApiKey](https://apis.io/schemas/ncku/ncku-api-key/)
+- [ApiKeyCreated](https://apis.io/schemas/ncku/ncku-api-key-created/)
+- [certificate](https://apis.io/schemas/ncku/ncku-certificate/)
+- [Client](https://apis.io/schemas/ncku/ncku-client/)
+- [ClientPrefix](https://apis.io/schemas/ncku/ncku-client-prefix/)
+- [client-type](https://apis.io/schemas/ncku/ncku-client-type/)
+- [DoiDetailItem](https://apis.io/schemas/ncku/ncku-doi-detail-item/)
+- [DoiListItem](https://apis.io/schemas/ncku/ncku-doi-list-item/)
+- [Event](https://apis.io/schemas/ncku/ncku-event/)
+- [Links](https://apis.io/schemas/ncku/ncku-links/)
+- [MetaArray](https://apis.io/schemas/ncku/ncku-meta-array/)
+- [MetaCore](https://apis.io/schemas/ncku/ncku-meta-core/)
+- [Prefix](https://apis.io/schemas/ncku/ncku-prefix/)
+- [Provider](https://apis.io/schemas/ncku/ncku-provider/)
+- [ProviderPrefix](https://apis.io/schemas/ncku/ncku-provider-prefix/)
+- [Report](https://apis.io/schemas/ncku/ncku-report/)
+- [RepositoryResponse](https://apis.io/schemas/ncku/ncku-repository-response/)
+- [repositoryType](https://apis.io/schemas/ncku/ncku-repository-type/)
+- [subject](https://apis.io/schemas/ncku/ncku-subject/)
+- [TotalsObject](https://apis.io/schemas/ncku/ncku-totals-object/)
+
 #### JSON-LD (1)
 
 Linked-data contexts for the provider's vocabulary.
@@ -146,7 +172,7 @@ What the API costs to run, by operation.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.ncku.edu.tw/index.php?Lang=en)
+- [Website](https://web.ncku.edu.tw/)
 - [Documentation](https://developers.exlibrisgroup.com/)
 - [Terms of service](https://data.ncku.edu.tw/zh_TW/about)
 - [GitHub](https://github.com/ncku-csie)
